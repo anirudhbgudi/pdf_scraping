@@ -1,0 +1,8 @@
+camelot-py[cv]
+tabula-py
+pdfplumber
+paddlepaddle
+paddleocr
+ocrmypdf
+pandas
+pillow
